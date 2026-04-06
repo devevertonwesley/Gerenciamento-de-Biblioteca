@@ -1,0 +1,23 @@
+Como Rodar o Projeto
+Clone o repositório:
+git clone https://github.com/devevertonwesley/Gerenciamento-de-Biblioteca.git
+
+Configure o Banco de Dados:
+
+Abra o phpMyAdmin.
+
+Crie um banco de dados chamado cadastro.
+
+Importe o arquivo localizado em /sql/schema.sql para criar as tabelas de livro, usuario, atendente, etc.
+
+Mova os arquivos:
+
+Coloque a pasta do projeto dentro do diretório htdocs do seu XAMPP.
+
+Ajuste a Conexão:
+
+Verifique se o arquivo config.php está configurado com as credenciais do seu MySQL local (usuário root e senha vazia por padrão no XAMPP).
+
+Acesse no Navegador:
+
+Digite localhost/nome-da-sua-pasta na barra de endereços.
